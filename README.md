@@ -27,3 +27,6 @@ ALTER USER dnmsqluser WITH PASSWORD = 'xxxx'
 --alter user password if you want at server level \
 ALTER LOGIN dnmsqluser WITH PASSWORD = 'xxxx';
 
+--drop user
+DROP USER IF EXISTS dnmsqluser;
+
